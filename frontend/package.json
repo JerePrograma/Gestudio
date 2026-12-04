@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.13.0",
-    "@cyclonedx/cyclonedx-npm": "6.0.1",
+    "@cyclonedx/cyclonedx-npm": "7.0.1",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.62.1",
     "@testing-library/dom": "^10.4.1",
@@ -56,6 +56,8 @@
     "@vitejs/plugin-react": "^4.3.4",
     "@vitest/coverage-v8": "4.1.10",
     "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "ajv-formats-draft2019": "1.6.1",
     "autoprefixer": "^10.4.20",
     "eslint": "10.7.0",
     "eslint-plugin-react-hooks": "7.1.1",
